@@ -1,3 +1,3 @@
 # badges-unlock
-i'm just exploring free github badges
+i'm just exploring github badges
 blah blah blah
